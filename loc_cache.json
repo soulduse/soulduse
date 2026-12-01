@@ -65,9 +65,9 @@
   "pushed_at": "2026-11-28T01:21:22Z"
  },
  "ads-lab": {
-  "additions": 9140,
-  "deletions": 317,
-  "pushed_at": "2026-11-30T04:03:54Z"
+  "additions": 9277,
+  "deletions": 322,
+  "pushed_at": "2026-12-01T10:05:38Z"
  },
  "ai-db": {
   "additions": 41511,
@@ -310,9 +310,9 @@
   "pushed_at": "2026-11-23T07:26:05Z"
  },
  "apis-py": {
-  "additions": 1002707,
-  "deletions": 56861,
-  "pushed_at": "2026-11-30T02:23:10Z"
+  "additions": 1012898,
+  "deletions": 57888,
+  "pushed_at": "2026-12-01T12:13:37Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -320,9 +320,9 @@
   "pushed_at": "2026-09-02T11:33:07Z"
  },
  "app-factory": {
-  "additions": 5229608,
+  "additions": 5230003,
   "deletions": 596627,
-  "pushed_at": "2026-11-29T23:06:04Z"
+  "pushed_at": "2026-11-30T23:06:00Z"
  },
  "app-factory-meta": {
   "additions": 79967,
@@ -525,9 +525,9 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 1798261,
-  "deletions": 217460,
-  "pushed_at": "2026-11-30T05:29:31Z"
+  "additions": 1800057,
+  "deletions": 217703,
+  "pushed_at": "2026-12-01T11:50:24Z"
  },
  "daum-stock-api-aws-lambda": {
   "additions": 108,
@@ -1015,9 +1015,9 @@
   "pushed_at": "2026-11-13T04:25:41Z"
  },
  "lotto-machine": {
-  "additions": 80472,
-  "deletions": 10292,
-  "pushed_at": "2026-11-29T05:18:08Z"
+  "additions": 80632,
+  "deletions": 10325,
+  "pushed_at": "2026-12-01T06:29:38Z"
  },
  "mac-clipboard": {
   "additions": 51194,
@@ -1402,7 +1402,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-11-29T04:56:55Z"
+  "pushed_at": "2026-11-30T05:34:21Z"
  },
  "spellchecker": {
   "additions": 6125,
@@ -1467,7 +1467,7 @@
  "stock-app-template": {
   "additions": 290055,
   "deletions": 92448,
-  "pushed_at": "2026-11-29T10:30:27Z"
+  "pushed_at": "2026-12-01T06:08:57Z"
  },
  "stock-girl-project": {
   "additions": 20424,
