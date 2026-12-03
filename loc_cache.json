@@ -40,9 +40,9 @@
   "pushed_at": "2015-06-26T02:01:33Z"
  },
  "admob-pro": {
-  "additions": 254568,
-  "deletions": 62957,
-  "pushed_at": "2026-12-02T11:24:30Z"
+  "additions": 254597,
+  "deletions": 62963,
+  "pushed_at": "2026-12-03T13:12:00Z"
  },
  "admob-pro-android": {
   "additions": 31680,
@@ -60,9 +60,9 @@
   "pushed_at": "2026-11-17T04:58:55Z"
  },
  "admob-pro-server-py": {
-  "additions": 197166,
-  "deletions": 8705,
-  "pushed_at": "2026-12-02T11:19:22Z"
+  "additions": 197378,
+  "deletions": 8725,
+  "pushed_at": "2026-12-03T13:27:13Z"
  },
  "ads-lab": {
   "additions": 10895,
@@ -310,9 +310,9 @@
   "pushed_at": "2026-11-23T07:26:05Z"
  },
  "apis-py": {
-  "additions": 1027483,
-  "deletions": 58872,
-  "pushed_at": "2026-12-02T19:25:47Z"
+  "additions": 1033885,
+  "deletions": 59685,
+  "pushed_at": "2026-12-03T19:09:53Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -320,9 +320,9 @@
   "pushed_at": "2026-09-02T11:33:07Z"
  },
  "app-factory": {
-  "additions": 5230373,
+  "additions": 5231178,
   "deletions": 596627,
-  "pushed_at": "2026-12-01T23:09:43Z"
+  "pushed_at": "2026-12-03T23:06:29Z"
  },
  "app-factory-meta": {
   "additions": 79967,
@@ -525,9 +525,9 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 1822935,
-  "deletions": 217826,
-  "pushed_at": "2026-12-02T15:39:31Z"
+  "additions": 1828924,
+  "deletions": 222314,
+  "pushed_at": "2026-12-03T17:14:25Z"
  },
  "daum-stock-api-aws-lambda": {
   "additions": 108,
@@ -1402,7 +1402,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-01T13:31:16Z"
+  "pushed_at": "2026-12-02T19:34:14Z"
  },
  "spellchecker": {
   "additions": 6125,
