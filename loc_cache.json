@@ -65,9 +65,9 @@
   "pushed_at": "2026-12-03T13:27:13Z"
  },
  "ads-lab": {
-  "additions": 11767,
-  "deletions": 521,
-  "pushed_at": "2026-12-04T11:56:52Z"
+  "additions": 13297,
+  "deletions": 628,
+  "pushed_at": "2026-12-05T05:23:02Z"
  },
  "ai-db": {
   "additions": 41511,
@@ -310,9 +310,9 @@
   "pushed_at": "2026-11-23T07:26:05Z"
  },
  "apis-py": {
-  "additions": 1034591,
-  "deletions": 59711,
-  "pushed_at": "2026-12-04T12:06:27Z"
+  "additions": 1041438,
+  "deletions": 59983,
+  "pushed_at": "2026-12-05T05:29:21Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -320,9 +320,9 @@
   "pushed_at": "2026-09-02T11:33:07Z"
  },
  "app-factory": {
-  "additions": 5231178,
+  "additions": 5231514,
   "deletions": 596627,
-  "pushed_at": "2026-12-03T23:06:29Z"
+  "pushed_at": "2026-12-04T23:05:52Z"
  },
  "app-factory-meta": {
   "additions": 79967,
@@ -525,9 +525,9 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 1829128,
-  "deletions": 222336,
-  "pushed_at": "2026-12-04T12:15:43Z"
+  "additions": 2094188,
+  "deletions": 228791,
+  "pushed_at": "2026-12-05T05:29:57Z"
  },
  "daum-stock-api-aws-lambda": {
   "additions": 108,
@@ -940,9 +940,9 @@
   "pushed_at": "2017-06-27T12:21:34Z"
  },
  "javis": {
-  "additions": 15034,
+  "additions": 15160,
   "deletions": 886,
-  "pushed_at": "2026-11-28T02:17:29Z"
+  "pushed_at": "2026-12-04T15:36:07Z"
  },
  "jelly-lab-web": {
   "additions": 58586,
@@ -1402,7 +1402,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-03T23:08:43Z"
+  "pushed_at": "2026-12-04T12:22:51Z"
  },
  "spellchecker": {
   "additions": 6125,
@@ -1467,7 +1467,7 @@
  "stock-app-template": {
   "additions": 290055,
   "deletions": 92448,
-  "pushed_at": "2026-12-04T01:24:01Z"
+  "pushed_at": "2026-12-04T16:38:52Z"
  },
  "stock-girl-project": {
   "additions": 20424,
@@ -1620,9 +1620,9 @@
   "pushed_at": "2026-11-12T04:28:07Z"
  },
  "voc-hub": {
-  "additions": 8100,
+  "additions": 8130,
   "deletions": 162,
-  "pushed_at": "2026-11-27T07:59:33Z"
+  "pushed_at": "2026-12-04T13:41:31Z"
  },
  "voice-gps": {
   "additions": 11222,
