@@ -40,9 +40,9 @@
   "pushed_at": "2015-06-26T02:01:33Z"
  },
  "admob-pro": {
-  "additions": 254597,
+  "additions": 255147,
   "deletions": 62963,
-  "pushed_at": "2026-12-03T13:12:00Z"
+  "pushed_at": "2026-12-06T23:52:12Z"
  },
  "admob-pro-android": {
   "additions": 31680,
@@ -310,9 +310,9 @@
   "pushed_at": "2026-11-23T07:26:05Z"
  },
  "apis-py": {
-  "additions": 1045612,
-  "deletions": 60278,
-  "pushed_at": "2026-12-06T00:33:15Z"
+  "additions": 1095265,
+  "deletions": 62115,
+  "pushed_at": "2026-12-07T03:54:48Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -320,14 +320,14 @@
   "pushed_at": "2026-09-02T11:33:07Z"
  },
  "app-factory": {
-  "additions": 5231864,
+  "additions": 5232215,
   "deletions": 596627,
-  "pushed_at": "2026-12-05T23:04:35Z"
+  "pushed_at": "2026-12-06T23:04:54Z"
  },
  "app-factory-meta": {
-  "additions": 79967,
-  "deletions": 351,
-  "pushed_at": "2026-11-28T02:40:31Z"
+  "additions": 79983,
+  "deletions": 352,
+  "pushed_at": "2026-12-07T04:02:45Z"
  },
  "app-hunter": {
   "additions": 0,
@@ -460,9 +460,9 @@
   "pushed_at": "2021-09-03T16:42:37Z"
  },
  "certprep": {
-  "additions": 174400,
+  "additions": 174409,
   "deletions": 9179,
-  "pushed_at": "2026-11-21T15:44:49Z"
+  "pushed_at": "2026-12-06T15:57:03Z"
  },
  "chat-gpt-api": {
   "additions": 354,
@@ -525,9 +525,9 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 2094188,
-  "deletions": 228791,
-  "pushed_at": "2026-12-05T05:29:57Z"
+  "additions": 2130960,
+  "deletions": 235202,
+  "pushed_at": "2026-12-07T03:31:35Z"
  },
  "daum-stock-api-aws-lambda": {
   "additions": 108,
@@ -907,7 +907,7 @@
  "ios-korean-spell-checker": {
   "additions": 16220,
   "deletions": 1979,
-  "pushed_at": "2026-09-23T11:56:36Z"
+  "pushed_at": "2026-12-06T23:54:43Z"
  },
  "ios-pixelheart-app": {
   "additions": 64079,
@@ -1305,9 +1305,9 @@
   "pushed_at": "2026-11-22T08:05:23Z"
  },
  "sea-forager": {
-  "additions": 215139,
-  "deletions": 18347,
-  "pushed_at": "2026-12-05T08:25:59Z"
+  "additions": 250307,
+  "deletions": 21579,
+  "pushed_at": "2026-12-06T20:46:11Z"
  },
  "seller-community": {
   "additions": 11361,
@@ -1402,7 +1402,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-05T05:33:23Z"
+  "pushed_at": "2026-12-06T05:13:11Z"
  },
  "spellchecker": {
   "additions": 6125,
@@ -1565,9 +1565,9 @@
   "pushed_at": "2025-10-02T10:46:07Z"
  },
  "tidecast": {
-  "additions": 22281,
-  "deletions": 1810,
-  "pushed_at": "2026-10-17T12:51:27Z"
+  "additions": 32134,
+  "deletions": 3410,
+  "pushed_at": "2026-12-07T02:58:19Z"
  },
  "tidy-room": {
   "additions": 9978,
@@ -1640,9 +1640,9 @@
   "pushed_at": "2022-03-15T12:09:42Z"
  },
  "warm-greetings": {
-  "additions": 111610,
-  "deletions": 7072,
-  "pushed_at": "2026-11-21T03:08:39Z"
+  "additions": 112178,
+  "deletions": 7188,
+  "pushed_at": "2026-12-06T14:36:50Z"
  },
  "web-beginner": {
   "additions": 4147,
