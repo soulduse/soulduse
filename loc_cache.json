@@ -310,9 +310,9 @@
   "pushed_at": "2026-11-23T07:26:05Z"
  },
  "apis-py": {
-  "additions": 1112754,
-  "deletions": 63292,
-  "pushed_at": "2026-12-08T06:27:28Z"
+  "additions": 1114648,
+  "deletions": 63424,
+  "pushed_at": "2026-12-09T08:03:19Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -320,9 +320,9 @@
   "pushed_at": "2026-09-02T11:33:07Z"
  },
  "app-factory": {
-  "additions": 5232550,
+  "additions": 5232911,
   "deletions": 596627,
-  "pushed_at": "2026-12-07T23:05:28Z"
+  "pushed_at": "2026-12-08T23:09:20Z"
  },
  "app-factory-meta": {
   "additions": 79983,
@@ -525,9 +525,9 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 2154021,
-  "deletions": 245239,
-  "pushed_at": "2026-12-08T08:36:32Z"
+  "additions": 2157034,
+  "deletions": 245649,
+  "pushed_at": "2026-12-09T08:47:18Z"
  },
  "daum-stock-api-aws-lambda": {
   "additions": 108,
@@ -805,9 +805,9 @@
   "pushed_at": "2023-03-17T14:09:22Z"
  },
  "gwanjesil": {
-  "additions": 8208,
-  "deletions": 550,
-  "pushed_at": "2026-11-28T02:17:31Z"
+  "additions": 8213,
+  "deletions": 551,
+  "pushed_at": "2026-12-08T11:48:56Z"
  },
  "hangul-keyboard": {
   "additions": 11092,
@@ -1402,7 +1402,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-07T05:37:25Z"
+  "pushed_at": "2026-12-08T09:18:55Z"
  },
  "spellchecker": {
   "additions": 6125,
@@ -1467,7 +1467,7 @@
  "stock-app-template": {
   "additions": 290190,
   "deletions": 92465,
-  "pushed_at": "2026-12-08T08:51:45Z"
+  "pushed_at": "2026-12-08T11:33:40Z"
  },
  "stock-girl-project": {
   "additions": 20424,
@@ -1565,9 +1565,9 @@
   "pushed_at": "2025-10-02T10:46:07Z"
  },
  "tidecast": {
-  "additions": 34100,
-  "deletions": 3789,
-  "pushed_at": "2026-12-08T06:49:46Z"
+  "additions": 35666,
+  "deletions": 3820,
+  "pushed_at": "2026-12-09T08:11:56Z"
  },
  "tidy-room": {
   "additions": 9978,
@@ -1605,9 +1605,9 @@
   "pushed_at": "2023-12-15T13:13:17Z"
  },
  "tw-stock-daily": {
-  "additions": 27303,
-  "deletions": 1090,
-  "pushed_at": "2026-12-08T06:27:12Z"
+  "additions": 30294,
+  "deletions": 1096,
+  "pushed_at": "2026-12-08T09:28:40Z"
  },
  "type16": {
   "additions": 180310,
