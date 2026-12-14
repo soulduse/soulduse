@@ -305,14 +305,14 @@
   "pushed_at": "2026-12-12T15:53:26Z"
  },
  "apis-frontend": {
-  "additions": 114534,
-  "deletions": 21810,
-  "pushed_at": "2026-11-23T07:26:05Z"
+  "additions": 114558,
+  "deletions": 21814,
+  "pushed_at": "2026-12-13T12:16:42Z"
  },
  "apis-py": {
-  "additions": 1215208,
-  "deletions": 69645,
-  "pushed_at": "2026-12-13T10:25:21Z"
+  "additions": 1219075,
+  "deletions": 69827,
+  "pushed_at": "2026-12-14T11:44:29Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -500,9 +500,9 @@
   "pushed_at": "2018-09-04T02:03:40Z"
  },
  "cozy-fishing": {
-  "additions": 147666,
-  "deletions": 8143,
-  "pushed_at": "2026-12-13T10:19:00Z"
+  "additions": 152149,
+  "deletions": 8573,
+  "pushed_at": "2026-12-14T10:28:10Z"
  },
  "crawling-node": {
   "additions": 5969,
@@ -525,9 +525,9 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 2409015,
-  "deletions": 272420,
-  "pushed_at": "2026-12-13T05:16:01Z"
+  "additions": 2409337,
+  "deletions": 272443,
+  "pushed_at": "2026-12-14T11:44:18Z"
  },
  "daum-stock-api-aws-lambda": {
   "additions": 108,
@@ -825,9 +825,9 @@
   "pushed_at": "2026-04-08T02:09:00Z"
  },
  "herdr-config": {
-  "additions": 9584,
-  "deletions": 855,
-  "pushed_at": "2026-12-13T04:14:43Z"
+  "additions": 9651,
+  "deletions": 874,
+  "pushed_at": "2026-12-14T07:52:36Z"
  },
  "hot-keyword-tube": {
   "additions": 10899,
@@ -1279,6 +1279,11 @@
   "deletions": 0,
   "pushed_at": "2026-10-01T04:52:38Z"
  },
+ "roarm-studio": {
+  "additions": 27525,
+  "deletions": 0,
+  "pushed_at": "2026-12-13T12:28:38Z"
+ },
  "scraping-lexica-intro-images": {
   "additions": 165,
   "deletions": 17,
@@ -1310,9 +1315,9 @@
   "pushed_at": "2026-11-22T08:05:23Z"
  },
  "sea-forager": {
-  "additions": 257599,
-  "deletions": 22272,
-  "pushed_at": "2026-12-13T03:45:34Z"
+  "additions": 259093,
+  "deletions": 22433,
+  "pushed_at": "2026-12-14T10:35:58Z"
  },
  "seller-community": {
   "additions": 11361,
@@ -1407,12 +1412,12 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-12T13:14:24Z"
+  "pushed_at": "2026-12-13T11:06:13Z"
  },
  "spellchecker": {
   "additions": 6125,
   "deletions": 1268,
-  "pushed_at": "2026-12-07T06:22:58Z"
+  "pushed_at": "2026-12-13T14:47:59Z"
  },
  "spider-nest": {
   "additions": 63647,
@@ -1445,9 +1450,9 @@
   "pushed_at": "2023-12-06T01:36:13Z"
  },
  "stack-defense": {
-  "additions": 332750,
-  "deletions": 30521,
-  "pushed_at": "2026-12-10T05:21:19Z"
+  "additions": 333760,
+  "deletions": 31362,
+  "pushed_at": "2026-12-14T02:31:46Z"
  },
  "stock-admin": {
   "additions": 31210,
@@ -1550,9 +1555,9 @@
   "pushed_at": "2026-07-18T07:48:36Z"
  },
  "team-ai": {
-  "additions": 12921,
-  "deletions": 1286,
-  "pushed_at": "2026-12-10T01:58:33Z"
+  "additions": 12951,
+  "deletions": 1292,
+  "pushed_at": "2026-12-13T14:55:40Z"
  },
  "text-counter": {
   "additions": 1080,
