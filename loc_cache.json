@@ -87,7 +87,7 @@
  "ai-token-monitor": {
   "additions": 69703,
   "deletions": 16079,
-  "pushed_at": "2026-12-22T04:43:08Z"
+  "pushed_at": "2026-12-22T05:06:58Z"
  },
  "aireal-scout": {
   "additions": 1396,
@@ -310,9 +310,9 @@
   "pushed_at": "2026-12-22T03:53:14Z"
  },
  "apis-py": {
-  "additions": 1323145,
-  "deletions": 74877,
-  "pushed_at": "2026-12-22T04:31:19Z"
+  "additions": 1326934,
+  "deletions": 75311,
+  "pushed_at": "2026-12-22T14:22:15Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -358,6 +358,11 @@
   "additions": 6531,
   "deletions": 336,
   "pushed_at": "2026-01-28T02:29:03Z"
+ },
+ "asset-forge": {
+  "additions": 4793,
+  "deletions": 208,
+  "pushed_at": "2026-12-22T16:50:21Z"
  },
  "audio-pipeline": {
   "additions": 3034,
@@ -525,9 +530,19 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 2722789,
-  "deletions": 329107,
-  "pushed_at": "2026-12-22T05:02:40Z"
+  "additions": 2734235,
+  "deletions": 330878,
+  "pushed_at": "2026-12-22T16:06:47Z"
+ },
+ "dark-slayer-2": {
+  "additions": 1030110,
+  "deletions": 743679,
+  "pushed_at": "2026-12-23T04:03:47Z"
+ },
+ "dark-slayer-2-grave3d": {
+  "additions": 312626,
+  "deletions": 0,
+  "pushed_at": "2026-12-22T06:37:30Z"
  },
  "daum-stock-api-aws-lambda": {
   "additions": 108,
@@ -1020,9 +1035,9 @@
   "pushed_at": "2026-11-13T04:25:41Z"
  },
  "loop-island": {
-  "additions": 283129,
-  "deletions": 26385,
-  "pushed_at": "2026-12-22T04:56:40Z"
+  "additions": 293679,
+  "deletions": 26823,
+  "pushed_at": "2026-12-22T09:42:00Z"
  },
  "lotto-machine": {
   "additions": 80632,
@@ -1305,9 +1320,9 @@
   "pushed_at": "2026-11-18T09:36:39Z"
  },
  "screen-pet-proto": {
-  "additions": 1909866,
-  "deletions": 66046,
-  "pushed_at": "2026-12-13T03:36:46Z"
+  "additions": 1911165,
+  "deletions": 66379,
+  "pushed_at": "2026-12-22T09:26:16Z"
  },
  "screenshot-work-backend": {
   "additions": 0,
@@ -1422,7 +1437,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-21T03:29:29Z"
+  "pushed_at": "2026-12-22T05:03:30Z"
  },
  "spellchecker": {
   "additions": 6125,
