@@ -65,9 +65,9 @@
   "pushed_at": "2026-12-24T09:05:36Z"
  },
  "ads-lab": {
-  "additions": 16805,
-  "deletions": 816,
-  "pushed_at": "2026-12-23T14:30:52Z"
+  "additions": 17040,
+  "deletions": 826,
+  "pushed_at": "2026-12-25T14:16:45Z"
  },
  "ai-db": {
   "additions": 41511,
@@ -85,9 +85,9 @@
   "pushed_at": "2024-12-11T04:22:50Z"
  },
  "ai-token-monitor": {
-  "additions": 69703,
-  "deletions": 16079,
-  "pushed_at": "2026-12-22T05:06:58Z"
+  "additions": 69822,
+  "deletions": 16104,
+  "pushed_at": "2026-12-26T02:06:46Z"
  },
  "aireal-scout": {
   "additions": 1396,
@@ -310,9 +310,9 @@
   "pushed_at": "2026-12-22T03:53:14Z"
  },
  "apis-py": {
-  "additions": 1333955,
-  "deletions": 75886,
-  "pushed_at": "2026-12-24T15:17:09Z"
+  "additions": 1345959,
+  "deletions": 77314,
+  "pushed_at": "2026-12-26T03:59:09Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -360,9 +360,9 @@
   "pushed_at": "2026-01-28T02:29:03Z"
  },
  "asset-forge": {
-  "additions": 52047,
-  "deletions": 2608,
-  "pushed_at": "2026-12-25T04:01:02Z"
+  "additions": 60591,
+  "deletions": 3654,
+  "pushed_at": "2026-12-26T02:46:53Z"
  },
  "audio-pipeline": {
   "additions": 3034,
@@ -485,9 +485,9 @@
   "pushed_at": "2026-10-22T11:21:06Z"
  },
  "claude-skills": {
-  "additions": 17438,
-  "deletions": 953,
-  "pushed_at": "2026-11-28T13:52:35Z"
+  "additions": 21458,
+  "deletions": 1471,
+  "pushed_at": "2026-12-25T14:16:32Z"
  },
  "codebear-web-site": {
   "additions": 10473,
@@ -530,14 +530,14 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 2750480,
-  "deletions": 332529,
-  "pushed_at": "2026-12-25T04:05:11Z"
+  "additions": 2767960,
+  "deletions": 334840,
+  "pushed_at": "2026-12-26T03:26:24Z"
  },
  "dark-slayer-2": {
-  "additions": 3789364,
-  "deletions": 1212784,
-  "pushed_at": "2026-12-25T03:29:33Z"
+  "additions": 5587616,
+  "deletions": 2295130,
+  "pushed_at": "2026-12-26T03:49:09Z"
  },
  "dark-slayer-2-grave3d": {
   "additions": 312626,
@@ -1035,9 +1035,9 @@
   "pushed_at": "2025-09-12T10:25:25Z"
  },
  "line-surf": {
-  "additions": 28802,
-  "deletions": 2215,
-  "pushed_at": "2026-11-13T04:25:41Z"
+  "additions": 39397,
+  "deletions": 3251,
+  "pushed_at": "2026-12-26T02:37:18Z"
  },
  "loop-island": {
   "additions": 293679,
@@ -1274,6 +1274,11 @@
   "deletions": 3041,
   "pushed_at": "2024-10-15T14:29:59Z"
  },
+ "ref-hub": {
+  "additions": 5123,
+  "deletions": 19,
+  "pushed_at": "2026-12-26T03:15:50Z"
+ },
  "relight-poc": {
   "additions": 28987,
   "deletions": 330,
@@ -1442,7 +1447,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-24T04:28:02Z"
+  "pushed_at": "2026-12-25T04:06:43Z"
  },
  "spellchecker": {
   "additions": 6125,
@@ -1515,9 +1520,9 @@
   "pushed_at": "2024-11-08T14:35:56Z"
  },
  "stock-screener": {
-  "additions": 66733,
-  "deletions": 2604,
-  "pushed_at": "2026-11-29T04:15:01Z"
+  "additions": 66857,
+  "deletions": 2628,
+  "pushed_at": "2026-12-25T14:26:23Z"
  },
  "stock-tycoon": {
   "additions": 65967,
@@ -1585,9 +1590,9 @@
   "pushed_at": "2026-12-22T01:38:39Z"
  },
  "team-ai": {
-  "additions": 13000,
-  "deletions": 1486,
-  "pushed_at": "2026-12-24T12:33:37Z"
+  "additions": 13763,
+  "deletions": 1693,
+  "pushed_at": "2026-12-25T14:49:45Z"
  },
  "text-counter": {
   "additions": 1080,
