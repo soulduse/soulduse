@@ -310,9 +310,9 @@
   "pushed_at": "2026-12-22T03:53:14Z"
  },
  "apis-py": {
-  "additions": 1429421,
-  "deletions": 86887,
-  "pushed_at": "2026-12-30T04:15:35Z"
+  "additions": 1458108,
+  "deletions": 89279,
+  "pushed_at": "2026-12-31T04:31:36Z"
  },
  "apis-py-swallow-wip": {
   "additions": 466987,
@@ -320,9 +320,9 @@
   "pushed_at": "2026-09-02T11:33:07Z"
  },
  "app-factory": {
-  "additions": 5239179,
-  "deletions": 598750,
-  "pushed_at": "2026-12-29T13:50:28Z"
+  "additions": 5239958,
+  "deletions": 598751,
+  "pushed_at": "2026-12-30T13:21:51Z"
  },
  "app-factory-meta": {
   "additions": 110886,
@@ -360,9 +360,9 @@
   "pushed_at": "2026-01-28T02:29:03Z"
  },
  "asset-forge": {
-  "additions": 327312,
-  "deletions": 57274,
-  "pushed_at": "2026-12-29T22:53:47Z"
+  "additions": 400419,
+  "deletions": 126998,
+  "pushed_at": "2026-12-31T04:04:21Z"
  },
  "audio-pipeline": {
   "additions": 3034,
@@ -530,14 +530,14 @@
   "pushed_at": "2026-10-01T10:30:13Z"
  },
  "dark-slayer": {
-  "additions": 2935194,
-  "deletions": 367406,
-  "pushed_at": "2026-12-30T03:42:12Z"
+  "additions": 2947592,
+  "deletions": 370567,
+  "pushed_at": "2026-12-31T01:56:09Z"
  },
  "dark-slayer-2": {
-  "additions": 16081494,
-  "deletions": 6015049,
-  "pushed_at": "2026-12-30T02:58:08Z"
+  "additions": 18023355,
+  "deletions": 7226402,
+  "pushed_at": "2026-12-31T04:12:03Z"
  },
  "dark-slayer-2-grave3d": {
   "additions": 312626,
@@ -885,9 +885,9 @@
   "pushed_at": "2026-08-18T12:23:18Z"
  },
  "infinityapps-site": {
-  "additions": 114,
-  "deletions": 34,
-  "pushed_at": "2026-08-18T08:00:19Z"
+  "additions": 207,
+  "deletions": 102,
+  "pushed_at": "2026-12-30T12:17:59Z"
  },
  "inflearn-courses": {
   "additions": 14860,
@@ -1042,7 +1042,7 @@
  "loop-island": {
   "additions": 826182,
   "deletions": 62604,
-  "pushed_at": "2026-12-30T02:51:46Z"
+  "pushed_at": "2026-12-31T02:28:59Z"
  },
  "lotto-machine": {
   "additions": 80951,
@@ -1060,9 +1060,9 @@
   "pushed_at": "2025-10-13T06:43:10Z"
  },
  "meadow-keep": {
-  "additions": 1342714,
-  "deletions": 57935,
-  "pushed_at": "2026-12-30T03:30:15Z"
+  "additions": 1347095,
+  "deletions": 58503,
+  "pushed_at": "2026-12-30T12:58:33Z"
  },
  "mecha-defense": {
   "additions": 34041,
@@ -1350,9 +1350,9 @@
   "pushed_at": "2026-12-27T12:34:14Z"
  },
  "sea-forager": {
-  "additions": 299064,
-  "deletions": 32543,
-  "pushed_at": "2026-12-29T13:11:08Z"
+  "additions": 299581,
+  "deletions": 32608,
+  "pushed_at": "2026-12-31T02:09:13Z"
  },
  "seller-community": {
   "additions": 11361,
@@ -1447,7 +1447,7 @@
  "soulduse": {
   "additions": 2264,
   "deletions": 185,
-  "pushed_at": "2026-12-29T05:30:48Z"
+  "pushed_at": "2026-12-30T04:29:47Z"
  },
  "spellchecker": {
   "additions": 6125,
@@ -1485,9 +1485,9 @@
   "pushed_at": "2023-12-06T01:36:13Z"
  },
  "stack-defense": {
-  "additions": 740730,
-  "deletions": 35302,
-  "pushed_at": "2026-12-28T13:44:36Z"
+  "additions": 762025,
+  "deletions": 35569,
+  "pushed_at": "2026-12-30T06:59:18Z"
  },
  "stock-admin": {
   "additions": 31210,
